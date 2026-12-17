@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mg-Project — Sean’s portfolio</title>
+  <meta name="description" content="Explore Sean’s digital products and Content Studio channels at Mg-Project." data-description="Produk digital dan karya Content Studio yang dikembangkan Sean di Mg-Project.">
+  <meta name="theme-color" content="#faf9f4">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" type="image/svg+xml" href="assets/orbit.svg">
+  <script src="portfolio.js"></script>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-id="Lewati navigasi">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M3 21l1.3-5a9.5 9.5 0 1 1 3.7 3.7Z"/><path d="M8 7q-1 6 8 10l1-3-3-1-1 1-3-3 1-1-1-3Z" fill="currentColor" stroke-width=".8"/></symbol>
+    <symbol id="youtube" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 4C1 4 1 4 1 12s0 8 11 8 11 0 11-8S23 4 12 4M10 8v8l6-4Z"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21 3 12C-3 5 7-1 12 6c5-7 15-1 9 6Z"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="assets/mg-hybrid.svg" width="175" height="35" alt="Mg-Project"></a>
+    <nav aria-label="Main navigation" data-label="Navigasi utama">
+      <a href="#produk" data-id="Produk">Products</a>
+      <a href="#studio">Content Studio</a>
+      <a href="#sean">Founder</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language" data-label="Bahasa" hidden>
+      <button type="button" class="theme" aria-label="Dark mode" data-label="Mode gelap" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3M4 20l3-3M17 7l3-3"/></svg>
+      </button>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20"/></svg>
+      <button type="button" lang="id" aria-label="Bahasa Indonesia" aria-pressed="false">ID</button>
+      <button type="button" lang="en" aria-label="English" aria-pressed="true">EN</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="cover" aria-labelledby="title">
+      <h1 id="title">
+        <span><span data-id="Produk yang">Products</span> <span data-id="kami bangun.">we build.</span></span>
+        <em><span data-id="Cerita yang">Stories</span> <span data-id="kami buat.">we tell.</span></em>
+      </h1>
+      <a href="#produk" class="cta"><span data-id="Lihat karya">Explore our work</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+      <div class="slider" role="region" aria-label="Featured products" data-label="Pilihan produk">
+      <div class="screens" id="slides">
+        <a class="track" href="#trackthechain">
+          <span class="screen-title">TrackTheChain<svg aria-hidden="true"><use href="#down"/></svg></span>
+          <img src="assets/track.webp" width="1220" height="800" alt="TrackTheChain — block, transaction and address search" data-alt="TrackTheChain — pencarian blok, transaksi, dan alamat">
+        </a>
+        <a class="peak" href="#propeak">
+          <span class="screen-title">ProPeak Outdoor <small>Demo</small><svg aria-hidden="true"><use href="#down"/></svg></span>
+          <img src="assets/propeak.webp" width="1220" height="800" fetchpriority="high" alt="ProPeak Outdoor — hiking gear rental demo homepage" data-alt="ProPeak Outdoor — halaman demo penyewaan alat pendakian">
+        </a>
+        <a class="radar" href="#byebyefunds">
+          <span class="screen-title">ByeByeFunds<svg aria-hidden="true"><use href="#down"/></svg></span>
+          <img src="assets/radar.webp" width="1220" height="800" alt="ByeByeFunds — liquidation overview across exchanges" data-alt="ByeByeFunds — ringkasan likuidasi di beberapa bursa">
+        </a>
+        <a href="#afterpayday" hidden>
+          <span class="screen-title">AfterPayday <small>Demo</small><svg aria-hidden="true"><use href="#down"/></svg></span>
+          <img src="assets/pay.webp" width="2440" height="1600" alt="AfterPayday — a cash flow simulation with Duit Pop" data-alt="AfterPayday — simulasi arus kas bersama Duit Pop">
+        </a>
+      </div>
+      <div class="controls">
+        <button type="button" aria-controls="slides" aria-label="Previous product" data-label="Produk sebelumnya"><svg aria-hidden="true"><use href="#down"/></svg></button>
+        <output aria-live="polite" aria-atomic="true">1 / 4</output>
+        <button type="button" aria-controls="slides" aria-label="Next product" data-label="Produk berikutnya"><svg aria-hidden="true"><use href="#down"/></svg></button>
+      </div>
+      </div>
+    </section>
+    <section class="wrap products" id="produk" aria-labelledby="pt">
+      <h2 id="pt" data-id="Produk">Products</h2>
+      <article id="propeak">
+        <div>
+          <h3><img class="product-logo propeak-logo" src="assets/propeak-brand.png" alt="ProPeak Outdoor"></h3>
+          <p class="status" data-id="Demo situs rental">Rental website demo</p>
+        </div>
+        <p data-id="Katalog ini membantu pendaki di Batu dan Malang memilih perlengkapan dan memperkirakan biaya sewa sebelum berangkat. Situs demo ini tidak menerima pemesanan.">Hikers in Batu and Malang can browse camping gear and estimate rental costs before a trip. This demo does not accept bookings.</p>
+        <a class="external" href="https://dansus021.github.io/propeak-website/" aria-label="Open ProPeak Outdoor demo" data-label="Buka demo ProPeak Outdoor"><span data-id="Buka demo">Open demo</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+      </article>
+      <article id="afterpayday">
+        <div>
+          <h3><img class="product-logo pay-logo" src="assets/pay-brand.png" alt="AfterPayday"></h3>
+          <p class="status" data-id="Demo arus kas · Data sintetis">Cash flow demo · Synthetic data</p>
+        </div>
+        <p data-id="Tandai transfer antara dua rekening fiktif agar tidak dihitung sebagai belanja. Demo ini tidak terhubung ke bank dan tidak menerima unggahan berkas.">Mark a transfer between two fictional accounts to see why moving money is different from spending it. The demo has no bank connection or file uploads.</p>
+        <a class="external" href="https://dansus021.github.io/afterpayday-demo/" aria-label="Open AfterPayday demo" data-label="Buka demo AfterPayday"><span data-id="Buka demo">Open demo</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+      </article>
+      <article id="trackthechain">
+        <div>
+          <h3><img class="product-logo track-logo" src="assets/track-brand.png" alt="TrackTheChain"></h3>
+          <p class="status" data-id="Penjelajah blok · Publik">Block explorer · Public</p>
+        </div>
+        <p data-id="Pilih jaringan yang tertera di bukti transfer. Masukkan hash transaksi, nomor blok, atau alamat publik untuk menelusuri catatan blockchain tanpa menghubungkan dompet.">Choose the network shown on your transfer receipt. Look up a transaction hash, block number or public address without connecting a wallet.</p>
+        <a class="external" href="https://trackthechain.app/" aria-label="Visit TrackTheChain" data-label="Buka situs TrackTheChain"><span data-id="Buka situs">Visit site</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+      </article>
+      <article id="byebyefunds">
+        <div>
+          <h3><img class="product-logo radar-logo" src="assets/radar-brand.png" alt="ByeByeFunds"></h3>
+          <p class="status" data-id="Radar likuidasi · Publik">Liquidation radar · Public</p>
+        </div>
+        <p data-id="Pantau peringatan likuidasi kontrak perpetual dari lima bursa kripto. Telusuri riwayat peringatan untuk melihat kapan likuidasi melonjak dan membandingkan posisi long dan short.">Follow perpetual contract liquidation alerts from five crypto exchanges. Review past spikes and compare liquidations of long and short positions.</p>
+        <a class="external" href="https://byebyefunds.me/" aria-label="Visit ByeByeFunds" data-label="Buka situs ByeByeFunds"><span data-id="Buka situs">Visit site</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+      </article>
+    </section>
+    <section id="studio" aria-labelledby="ct">
+      <div class="wrap split">
+        <div>
+          <h2 id="ct"><em>Content Studio</em></h2>
+          <p data-id="Sean mengembangkan empat kanal di bawah Mg-Project.">Sean develops four channels under Mg-Project.</p>
+        </div>
+        <ul role="list">
+          <li><details name="channel"><summary>AxonTechPOV</summary><p data-id="AXON mengajak kita membongkar cara kerja teknologi dan bisnis di baliknya lewat animasi, dari industri chip sampai jaringan pasok global.">AXON uses animation to explore how technology works and who builds it, from chip makers to global supply chains.</p></details>
+            <a aria-label="YouTube · AxonTechPOV" href="https://www.youtube.com/@AxonTechPOV"><svg aria-hidden="true"><use href="#youtube"/></svg></a></li>
+          <li><details name="channel"><summary>Kelompok Seni Project</summary><p data-id="Kanal video dengan bermacam tema. Timnya mengibaratkan pilihan tontonan di sini seperti aneka lauk di warteg.">A mix of videos on different subjects. The team compares its selection to the variety of dishes at an Indonesian food stall.</p></details>
+            <a aria-label="YouTube · Kelompok Seni Project" href="https://www.youtube.com/@kelompokseni"><svg aria-hidden="true"><use href="#youtube"/></svg></a></li>
+          <li><details name="channel"><summary>Dunia Ada Baiknya</summary><p data-id="Animasi berbahasa Indonesia tentang kabar baik dari berbagai negara, dari pulihnya populasi satwa hingga temuan sains. Sumber cerita tersedia di deskripsi video.">Indonesian animations share good news from around the world, from wildlife recovery to scientific discoveries. Each video lists its sources.</p></details>
+            <a aria-label="YouTube · Dunia Ada Baiknya" href="https://www.youtube.com/@duniaadabaiknya"><svg aria-hidden="true"><use href="#youtube"/></svg></a></li>
+          <li><details name="channel"><summary>Learn and Earn with PIP</summary><p data-id="PIP menjelaskan satu pertanyaan keuangan dalam setiap animasi, mulai dari cara mengatur gaji sampai proses pengajuan KPR.">PIP explores one money question per animated episode, from budgeting a paycheck to applying for a mortgage.</p></details>
+            <a aria-label="YouTube · Learn and Earn with PIP" href="https://www.youtube.com/@learnearnwithpip"><svg aria-hidden="true"><use href="#youtube"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="wrap split founder" id="sean" aria-labelledby="ft">
+      <div>
+        <h2 id="ft" aria-label="Sean, Founder Mg-Project"><img src="assets/mg-hybrid.svg" width="175" height="35" alt="Mg-Project"></h2>
+        <p class="tagline" data-id="Produk untuk dipakai. Cerita untuk diikuti">Products to use. Stories to follow</p>
+      </div>
+      <div>
+        <p data-id="Mg-Project berarti Mega Project. Ambisinya besar: membangun produk yang dipakai orang dan kanal yang bikin mereka mau kembali.">Mg-Project stands for Mega Project. The ambition is big: build products people use and channels they want to return to.</p>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/mochammed-sean-adam-zulkarnain-824416118">LinkedIn<svg aria-hidden="true"><use href="#out"/></svg></a>
+          <a href="https://x.com/dansus021">X<svg aria-hidden="true"><use href="#out"/></svg></a>
+          <a href="https://instagram.com/sean_aincuy/">Instagram<svg aria-hidden="true"><use href="#out"/></svg></a>
+          <a href="https://linktr.ee/sean.ain">Linktree<svg aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="footer-row">
+      <a class="brand" href="#top"><img src="assets/mg-hybrid.svg" width="175" height="35" alt="Mg-Project"></a>
+      <nav aria-label="Footer" data-label="Navigasi bawah">
+        <a href="#produk" data-id="Produk">Products</a>
+        <a href="#studio">Content Studio</a>
+        <a href="#sean">Founder</a>
+        <a href="contact.html"><svg aria-hidden="true"><use href="#mail"/></svg><span data-id="Kontak">Contact Us</span></a>
+      </nav>
+    </div>
+    <div class="footer-row credits">
+      <span>© 2026 Mg-Project</span>
+      <span><span data-id="Dibuat dengan">Made with</span> <svg aria-hidden="true"><use href="#heart"/></svg> <span data-id="kopi, dan AI di Indonesia">coffee and AI in Indonesia</span></span>
+      <a class="back" href="#top"><span data-id="Kembali ke atas">Back to top</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>
