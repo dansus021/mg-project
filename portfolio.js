@@ -33,8 +33,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const path = link.getAttribute('href').split(/[?#]/)[0];
       link.setAttribute('href', path + (lang === 'id' ? '?lang=id' : '') + link.hash);
     }
-    if (contact) document.title = lang === 'id' ? 'Mg-Project — Kontak' : 'Mg-Project — Contact Us';
-    else document.title = lang === 'id' ? 'Mg-Project — Portofolio Sean' : 'Mg-Project — Sean’s portfolio';
+    if (contact) document.title = lang === 'id' ? 'Mega-Project ID — Kontak' : 'Mega-Project ID — Contact Us';
+    else document.title = lang === 'id' ? 'Mega-Project ID — Portofolio Sean' : 'Mega-Project ID — Sean’s portfolio';
     for (const entry of translations) entry.node[entry.property] = entry[lang];
     for (const button of buttons) button.setAttribute('aria-pressed', String(button.lang === lang));
   }

@@ -21,7 +21,7 @@ header, nav, .lang, footer, .social, footer a, .social a, .external, .cta {
 header, footer, nav { justify-content: space-between; }
 header { min-height: 6.5rem; flex-wrap: wrap; padding-block: .6rem; border-bottom: 1px solid var(--line); }
 .brand { display: flex; align-items: center; }
-.brand img { width: 143px; height: auto; }
+.brand img { width: min(46vw, 180px); height: auto; }
 nav { order: 1; width: 100%; flex-wrap: wrap; }
 nav a, .brand, .lang button, .social a, footer a, .external { align-content: center; min-height: 44px; }
 nav a, footer a { font-size: .95rem; font-weight: 550; text-decoration: none; }
@@ -106,7 +106,7 @@ footer .back svg { transform: rotate(180deg); }
 @media (min-width: 48rem) {
   header { min-height: 5.5rem; display: grid; grid-template-columns: 1fr auto 1fr; }
   .brand { justify-self: start; }
-  .brand img { width: 175px; }
+  .brand img { width: min(24vw, 222px); }
   nav { order: 0; width: auto; gap: clamp(1.75rem,3.2vw,3rem); }
   .lang { justify-self: end; }
   nav a { font-size: 1rem; }
@@ -219,7 +219,7 @@ footer { display:block }
 .dark .theme svg:last-child { display:block }
 @media (max-width: 23rem) { .lang > svg { display:none } .lang .theme { margin-right:0 } }
 html.dark, .dark body, .dark .skip { background:#11141b; color:#f7f7f3; color-scheme:dark; --line:#3a404d; --muted:#bdc4d2; --blue:#9eb9ff }
-.dark :is(.brand,#ft) img { filter:invert(1) }
+.dark :is(.brand,#ft) img { filter:invert(1) hue-rotate(180deg) brightness(1.25) }
 .dark .product-logo { filter:brightness(0) invert(1) }
 .dark .cta { background:#f7f7f3; color:#11141b }
 .dark .slider::before { filter:brightness(.43) saturate(1.7) }

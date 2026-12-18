@@ -1,4 +1,4 @@
-# Mg-Project
+# Mega-Project ID
 
 Sean’s portfolio of digital products and creative channels.
 
