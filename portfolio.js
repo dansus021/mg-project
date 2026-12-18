@@ -48,6 +48,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const slides = [...deck.children];
     const [prev,next] = slider.querySelectorAll('button');
     const status = slider.querySelector('output');
+    const dots = slides.map((_, i) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', slides[(i+1)%slides.length].querySelector('.screen-title').firstChild.textContent.trim());
+      dot.setAttribute('aria-controls', deck.id);
+      dot.setAttribute('aria-current', String(i === 0));
+      dot.onclick = () => {
+        const delta = (i+1-current+slides.length)%slides.length;
+        if (delta) move(delta > slides.length/2 ? delta-slides.length : delta);
+      };
+      slider.querySelector('.dots').append(dot);
+      return dot;
+    });
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     const timing = { duration: 490, easing: 'cubic-bezier(.22,.75,.22,1)' };
 
@@ -70,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     function finishMotion() {
       deck.querySelector('.exiting')?.remove();
-      for (const card of slides) card.getAnimations().forEach(animation => animation.cancel());
+      for (const card of slides) card.getAnimations().forEach(animation => { if (!animation.animationName) animation.cancel(); });
     }
     reduced.addEventListener('change', finishMotion);
 
@@ -118,15 +131,19 @@ document.addEventListener('DOMContentLoaded', () => {
       const refocus = deck.contains(document.activeElement);
       current = (current + step + slides.length) % slides.length;
       const visible = [-1,0,1].map(offset => slides[(current + offset + slides.length) % slides.length]);
-      for (const slide of slides) slide.hidden = !visible.includes(slide);
+      for (const slide of slides) {
+        slide.hidden = !visible.includes(slide);
+        if (slide.hidden) slide.className = "";
+      }
       visible.forEach((slide,i) => {
         slide.className = ['track','peak','radar'][i];
         deck.append(slide);
       });
-      if (before) animateMove(before,step);
+      if (before) animateMove(before,Math.sign(step));
       const number = (current + slides.length - 1) % slides.length + 1;
-      status.textContent = number + ' / ' + slides.length;
-      status.setAttribute('aria-label', visible[1].querySelector('.screen-title').textContent);
+      dots.forEach((dot,i) => dot.setAttribute('aria-current',String(i === number-1)));
+      status.textContent = visible[1].querySelector('.screen-title').textContent;
+      if (document.activeElement.closest('.dots')) dots[number-1].focus({preventScroll:true});
       if (refocus) visible[1].focus({preventScroll:true});
     }
     prev.onclick = () => move(-1);
