@@ -261,3 +261,8 @@ html.dark, .dark body, .dark .skip { background:#11141b; color:#f7f7f3; color-sc
 #afterpayday { --symbol:url("assets/pay-brand.png"); --cut:76% }
 #trackthechain { --symbol:url("assets/track-brand.png"); --cut:77% }
 #byebyefunds { --symbol:url("assets/radar-brand.png"); --cut:77% }
+#beyond-the-price { --symbol:url("assets/beyond-the-price-brand.png"); --cut:80% }
+#dunia-ada-baiknya { --symbol:url("assets/dunia-ada-baiknya-brand.png"); --cut:66% }
+#beyond-the-price .product-logo { height:39px }
+#dunia-ada-baiknya .product-logo { height:54px }
+.screens a:is([href="#beyond-the-price"],[href="#dunia-ada-baiknya"]) .screen-title { gap:.35em; font-size:clamp(.86rem,1.1vw,1.1rem) }
