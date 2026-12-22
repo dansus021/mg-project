@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (slider) {
     const deck = slider.querySelector('.screens');
     const slides = [...deck.children];
-    const [prev,next] = slider.querySelectorAll('button');
+    const [autoplay,prev,next] = slider.querySelectorAll('button');
     const status = slider.querySelector('output');
     const dots = slides.map((_, i) => {
       const dot = document.createElement('button');
@@ -125,7 +125,52 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
     let current = 1;
-    function move(step) {
+    let enabled = !reduced.matches;
+    let timer, pressing = false;
+    let hovering = matchMedia('(hover:hover)').matches && slider.matches(':hover');
+
+    function labelPlayback() {
+      const id = document.documentElement.lang === 'id';
+      autoplay.classList.toggle('paused', !enabled);
+      autoplay.ariaLabel = enabled
+        ? (id ? 'Jeda slide otomatis' : 'Pause slideshow')
+        : (id ? 'Putar slide otomatis' : 'Play slideshow');
+      autoplay.title = autoplay.ariaLabel;
+    }
+    function schedule() {
+      clearTimeout(timer);
+      if (!enabled || document.hidden || pressing || hovering || deck.contains(document.activeElement) || slider.querySelector(':focus-visible')) return;
+      timer = setTimeout(() => move(1, true), 5000);
+    }
+    function setPlayback(on) {
+      enabled = on;
+      labelPlayback();
+      schedule();
+    }
+    autoplay.onclick = () => setPlayback(!enabled);
+    for (const button of buttons) button.addEventListener('click', labelPlayback);
+    reduced.addEventListener('change', () => setPlayback(false));
+    document.addEventListener('visibilitychange', schedule);
+    slider.addEventListener('pointerenter', e => {
+      hovering = e.pointerType === 'mouse';
+      schedule();
+    });
+    slider.addEventListener('pointerleave', () => { hovering = false; schedule(); });
+    slider.addEventListener('focusin', schedule);
+    slider.addEventListener('focusout', () => queueMicrotask(schedule));
+    slider.addEventListener('pointerdown', () => { pressing = true; schedule(); });
+    function release() {
+      if (!pressing) return;
+      pressing = false;
+      schedule();
+    }
+    window.addEventListener('pointerup', release);
+    window.addEventListener('pointercancel', release);
+    window.addEventListener('blur', release);
+    slider.addEventListener('click', schedule);
+    setPlayback(enabled);
+
+    function move(step, automatic = false) {
       const before = reduced.matches ? null : positions();
       finishMotion();
       const refocus = deck.contains(document.activeElement);
@@ -142,9 +187,10 @@ document.addEventListener('DOMContentLoaded', () => {
       if (before) animateMove(before,Math.sign(step));
       const number = (current + slides.length - 1) % slides.length + 1;
       dots.forEach((dot,i) => dot.setAttribute('aria-current',String(i === number-1)));
-      status.textContent = visible[1].querySelector('.screen-title').textContent;
-      if (document.activeElement.closest('.dots')) dots[number-1].focus({preventScroll:true});
+      if (!automatic) status.textContent = visible[1].querySelector('.screen-title').textContent;
+      if (!automatic && document.activeElement.closest('.dots')) dots[number-1].focus({preventScroll:true});
       if (refocus) visible[1].focus({preventScroll:true});
+      schedule();
     }
     prev.onclick = () => move(-1);
     next.onclick = () => move(1);

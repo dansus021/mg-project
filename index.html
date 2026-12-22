@@ -9,8 +9,8 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
   <link rel="icon" type="image/svg+xml" href="assets/orbit.svg">
-  <script src="portfolio.js?v=4"></script>
-  <link rel="stylesheet" href="portfolio.css?v=6">
+  <script src="portfolio.js?v=7"></script>
+  <link rel="stylesheet" href="portfolio.css?v=7">
 </head>
 <body>
   <a class="skip" href="#main" data-id="Lewati navigasi">Skip to content</a>
@@ -75,6 +75,9 @@
         </a>
       </div>
       <div class="controls">
+        <button type="button" class="autoplay" aria-controls="slides" aria-label="Pause slideshow">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path class="pause" d="M6 4h4v16H6zm8 0h4v16h-4z"/><path class="play" d="M6 3l14 9-14 9z"/></svg>
+        </button>
         <button type="button" aria-controls="slides" aria-label="Previous product" data-label="Produk sebelumnya"><svg aria-hidden="true"><use href="#down"/></svg></button>
         <div class="dots"></div><output aria-live="polite" aria-atomic="true"></output>
         <button type="button" aria-controls="slides" aria-label="Next product" data-label="Produk berikutnya"><svg aria-hidden="true"><use href="#down"/></svg></button>

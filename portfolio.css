@@ -161,6 +161,12 @@ footer .back svg { transform: rotate(180deg); }
 .controls { display:flex; position:relative; width:fit-content; margin:22px auto 0; padding:3px; border-radius:50px; align-items:center; gap:12px }
 .controls > button { display:grid; place-items:center; background:#ffffff67; color:inherit; width:44px; height:44px; border:1px solid #ffffffbd; border-radius:50%; cursor:pointer; font-size:18px }
 .controls svg { transform:rotate(90deg) }
+.controls .autoplay svg { transform:none; fill:currentColor; stroke:none; width:16px; height:16px }
+.autoplay:not(.paused) .play, .autoplay.paused .pause { display:none }
+@media (max-width: 380px) {
+  .controls { gap:4px }
+  .dots button { width:24px }
+}
 .controls > button:last-child svg { transform:rotate(-90deg) }
 .controls output { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
 .dots { display:flex }
