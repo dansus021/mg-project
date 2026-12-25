@@ -163,9 +163,9 @@ footer .back svg { transform: rotate(180deg); }
 .controls svg { transform:rotate(90deg) }
 .controls .autoplay svg { transform:none; fill:currentColor; stroke:none; width:16px; height:16px }
 .autoplay:not(.paused) .play, .autoplay.paused .pause { display:none }
-@media (max-width: 380px) {
+@media (max-width: 410px) {
   .controls { gap:4px }
-  .dots button { width:24px }
+  .controls .dots button { width:min(6.3vw,24px) }
 }
 .controls > button:last-child svg { transform:rotate(-90deg) }
 .controls output { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
@@ -272,3 +272,5 @@ html.dark, .dark body, .dark .skip { background:#11141b; color:#f7f7f3; color-sc
 #beyond-the-price .product-logo { height:39px }
 #dunia-ada-baiknya .product-logo { height:54px }
 .screens a:is([href="#beyond-the-price"],[href="#dunia-ada-baiknya"]) .screen-title { gap:.35em; font-size:clamp(.86rem,1.1vw,1.1rem) }
+#brewmap { --symbol:url("assets/brewmap-brand.png"); --cut:69% }
+.screens a[href="#brewmap"] .screen-title { font-size:clamp(.86rem,1.1vw,1.1rem) }

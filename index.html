@@ -10,7 +10,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
   <link rel="icon" type="image/svg+xml" href="assets/orbit.svg">
   <script src="portfolio.js?v=7"></script>
-  <link rel="stylesheet" href="portfolio.css?v=7">
+  <link rel="stylesheet" href="portfolio.css?v=8">
 </head>
 <body>
   <a class="skip" href="#main" data-id="Lewati navigasi">Skip to content</a>
@@ -49,29 +49,33 @@
       <a href="#produk" class="cta"><span data-id="Lihat karya">Explore our work</span><svg aria-hidden="true"><use href="#down"/></svg></a>
       <div class="slider" role="region" aria-label="Featured products" data-label="Pilihan produk">
       <div class="screens" id="slides">
-        <a class="track" href="#trackthechain">
-          <span class="screen-title">TrackTheChain<svg aria-hidden="true"><use href="#down"/></svg></span>
-          <img src="assets/track.webp" width="1220" height="800" alt="TrackTheChain — block, transaction and address search" data-alt="TrackTheChain — pencarian blok, transaksi, dan alamat">
+        <a class="track" href="#beyond-the-price">
+          <span class="screen-title">Beyond The Price <small>Demo</small><svg aria-hidden="true"><use href="#down"/></svg></span>
+          <img src="assets/beyond-the-price.webp" width="1220" height="800" alt="Beyond The Price — Indonesian company case studies" data-alt="Beyond The Price — Studi kasus perusahaan Indonesia">
         </a>
         <a class="peak" href="#propeak">
-          <span class="screen-title">ProPeak Outdoor <small>Demo</small><svg aria-hidden="true"><use href="#down"/></svg></span>
-          <img src="assets/propeak.webp" width="1220" height="800" fetchpriority="high" alt="ProPeak Outdoor — hiking gear rental demo homepage" data-alt="ProPeak Outdoor — halaman demo penyewaan alat pendakian">
+          <span class="screen-title">ProPeak Outdoor<svg aria-hidden="true"><use href="#down"/></svg></span>
+          <img src="assets/propeak.webp" width="1220" height="800" fetchpriority="high" alt="ProPeak Outdoor — hiking gear rental catalogue" data-alt="ProPeak Outdoor — katalog penyewaan alat pendakian">
         </a>
         <a class="radar" href="#byebyefunds">
           <span class="screen-title">ByeByeFunds<svg aria-hidden="true"><use href="#down"/></svg></span>
           <img src="assets/radar.webp" width="1220" height="800" alt="ByeByeFunds — liquidation overview across exchanges" data-alt="ByeByeFunds — ringkasan likuidasi di beberapa bursa">
         </a>
+        <a href="#dunia-ada-baiknya" hidden>
+          <span class="screen-title">Dunia Ada Baiknya<svg aria-hidden="true"><use href="#down"/></svg></span>
+          <img src="assets/dunia-ada-baiknya.webp" width="1220" height="800" alt="Dunia Ada Baiknya — Selected stories and videos" data-alt="Dunia Ada Baiknya — Berita dan video pilihan">
+        </a>
+        <a href="#trackthechain" hidden>
+          <span class="screen-title">TrackTheChain<svg aria-hidden="true"><use href="#down"/></svg></span>
+          <img src="assets/track.webp" width="1220" height="800" alt="TrackTheChain — block, transaction and address search" data-alt="TrackTheChain — pencarian blok, transaksi, dan alamat">
+        </a>
+        <a href="#brewmap" hidden>
+          <span class="screen-title">BrewMap <small data-id="Katalog contoh">Sample listings</small><svg aria-hidden="true"><use href="#down"/></svg></span>
+          <img src="assets/brewmap.webp" width="1220" height="800" alt="BrewMap — café search in Batu and Malang" data-alt="BrewMap — pencarian tempat ngopi di Batu dan Malang">
+        </a>
         <a href="#afterpayday" hidden>
           <span class="screen-title">AfterPayday <small>Demo</small><svg aria-hidden="true"><use href="#down"/></svg></span>
           <img src="assets/pay.webp" width="2440" height="1600" alt="AfterPayday — a cash flow simulation with Duit Pop" data-alt="AfterPayday — simulasi arus kas bersama Duit Pop">
-        </a>
-        <a href="#beyond-the-price" hidden>
-          <span class="screen-title">Beyond The Price <small>Demo</small><svg aria-hidden="true"><use href="#down"/></svg></span>
-          <img src="assets/beyond-the-price.webp" width="1220" height="800" alt="Beyond The Price — Indonesian company case studies" data-alt="Beyond The Price — Studi kasus perusahaan Indonesia">
-        </a>
-        <a href="#dunia-ada-baiknya" hidden>
-          <span class="screen-title">Dunia Ada Baiknya <small data-id="Pratinjau">Preview</small><svg aria-hidden="true"><use href="#down"/></svg></span>
-          <img src="assets/dunia-ada-baiknya.webp" width="1220" height="800" alt="Dunia Ada Baiknya — Selected stories and videos" data-alt="Dunia Ada Baiknya — Berita dan video pilihan">
         </a>
       </div>
       <div class="controls">
@@ -89,18 +93,10 @@
       <article id="propeak">
         <div>
           <h3><img class="product-logo propeak-logo" src="assets/propeak-brand.png" alt="ProPeak Outdoor"></h3>
-          <p class="status" data-id="Demo situs rental">Rental website demo</p>
+          <p class="status" data-id="Katalog sewa alat outdoor">Outdoor rental catalogue</p>
         </div>
-        <p data-id="Katalog ini membantu pendaki di Batu dan Malang memilih perlengkapan dan memperkirakan biaya sewa sebelum berangkat. Situs demo ini tidak menerima pemesanan.">Hikers in Batu and Malang can browse camping gear and estimate rental costs before a trip. This demo does not accept bookings.</p>
-        <a class="external" href="https://dansus021.github.io/propeak-website/" aria-label="Open ProPeak Outdoor demo" data-label="Buka demo ProPeak Outdoor"><span data-id="Buka demo">Open demo</span><svg aria-hidden="true"><use href="#out"/></svg></a>
-      </article>
-      <article id="afterpayday">
-        <div>
-          <h3><img class="product-logo pay-logo" src="assets/pay-brand.png" alt="AfterPayday"></h3>
-          <p class="status" data-id="Demo arus kas · Data sintetis">Cash flow demo · Synthetic data</p>
-        </div>
-        <p data-id="Tandai transfer antara dua rekening fiktif agar tidak dihitung sebagai belanja. Demo ini tidak terhubung ke bank dan tidak menerima unggahan berkas.">Mark a transfer between two fictional accounts to see why moving money is different from spending it. The demo has no bank connection or file uploads.</p>
-        <a class="external" href="https://dansus021.github.io/afterpayday-demo/" aria-label="Open AfterPayday demo" data-label="Buka demo AfterPayday"><span data-id="Buka demo">Open demo</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+        <p data-id="Pilih perlengkapan camping dan pendakian di Batu dan Malang, bandingkan harga, dan pelajari cara sewa sebelum berangkat.">Browse camping and hiking gear in Batu and Malang, compare rental prices and check how to rent before your trip.</p>
+        <a class="external" href="https://propeakoutdoor.store/" aria-label="Visit ProPeak Outdoor" data-label="Buka situs ProPeak Outdoor"><span data-id="Buka situs">Visit site</span><svg aria-hidden="true"><use href="#out"/></svg></a>
       </article>
       <article id="trackthechain">
         <div>
@@ -118,6 +114,30 @@
         <p data-id="Pantau peringatan likuidasi kontrak perpetual dari lima bursa kripto. Telusuri riwayat peringatan untuk melihat kapan likuidasi melonjak dan membandingkan posisi long dan short.">Follow perpetual contract liquidation alerts from five crypto exchanges. Review past spikes and compare liquidations of long and short positions.</p>
         <a class="external" href="https://byebyefunds.me/" aria-label="Visit ByeByeFunds" data-label="Buka situs ByeByeFunds"><span data-id="Buka situs">Visit site</span><svg aria-hidden="true"><use href="#out"/></svg></a>
       </article>
+      <article id="dunia-ada-baiknya">
+        <div>
+          <h3><img class="product-logo" src="assets/dunia-ada-baiknya-brand.png" alt="Dunia Ada Baiknya"></h3>
+          <p class="status" data-id="Kabar baik · Publik">Positive news · Public</p>
+        </div>
+        <p data-id="Temukan kabar baik dari berbagai negara berdasarkan topik, baca liputan di media asal, dan jelajahi video Dunia Ada Baiknya.">Browse good news from around the world by topic, read the original reporting and explore videos from Dunia Ada Baiknya.</p>
+        <a class="external" href="https://duniaadabaiknya.com/" aria-label="Visit Dunia Ada Baiknya" data-label="Buka situs Dunia Ada Baiknya"><span data-id="Buka situs">Visit site</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+      </article>
+      <article id="brewmap">
+        <div>
+          <h3><img class="product-logo" src="assets/brewmap-brand.png" alt="BrewMap"></h3>
+          <p class="status" data-id="Pencari tempat ngopi · Katalog contoh">Café finder · Sample listings</p>
+        </div>
+        <p data-id="Cari tempat ngopi di Batu atau Malang untuk bekerja, kumpul keluarga, atau menikmati pemandangan. Daftar tempat, harga, dan jam buka masih berupa contoh yang belum diverifikasi.">Find a café in Batu or Malang for work, a family outing or a scenic coffee break. Listings, prices and opening hours are unverified examples.</p>
+        <a class="external" href="https://dansus021.github.io/brewmap/" aria-label="Visit BrewMap" data-label="Buka situs BrewMap"><span data-id="Buka situs">Visit site</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+      </article>
+      <article id="afterpayday">
+        <div>
+          <h3><img class="product-logo pay-logo" src="assets/pay-brand.png" alt="AfterPayday"></h3>
+          <p class="status" data-id="Demo arus kas · Data sintetis">Cash flow demo · Synthetic data</p>
+        </div>
+        <p data-id="Tandai transfer antara dua rekening fiktif agar tidak dihitung sebagai belanja. Demo ini tidak terhubung ke bank dan tidak menerima unggahan berkas.">Mark a transfer between two fictional accounts to see why moving money is different from spending it. The demo has no bank connection or file uploads.</p>
+        <a class="external" href="https://dansus021.github.io/afterpayday-demo/" aria-label="Open AfterPayday demo" data-label="Buka demo AfterPayday"><span data-id="Buka demo">Open demo</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+      </article>
       <article id="beyond-the-price">
         <div>
           <h3><img class="product-logo" src="assets/beyond-the-price-brand.png" alt="Beyond The Price"></h3>
@@ -125,14 +145,6 @@
         </div>
         <p data-id="Kenali bisnis di balik saham Indonesia lewat studi kasus dan diagram arus kas, lalu coba kelola portofolio virtual. Harga dan data keuangan yang ditampilkan adalah simulasi.">Explore Indonesian businesses through case studies and cash flow diagrams, then practise with a virtual portfolio. Prices and financial figures are simulated.</p>
         <a class="external" href="https://dansus021.github.io/beyond-the-price/" aria-label="Open demo — Beyond The Price" data-label="Buka demo — Beyond The Price"><span data-id="Buka demo">Open demo</span><svg aria-hidden="true"><use href="#out"/></svg></a>
-      </article>
-      <article id="dunia-ada-baiknya">
-        <div>
-          <h3><img class="product-logo" src="assets/dunia-ada-baiknya-brand.png" alt="Dunia Ada Baiknya"></h3>
-          <p class="status" data-id="Kabar baik · Pratinjau arsip">Positive news · Archive preview</p>
-        </div>
-        <p data-id="Temukan kabar baik dari berbagai belahan dunia dalam arsip kanal ini. Baca liputan lengkap di media asal atau cari video pilihan di YouTube.">Discover good news from around the world in the channel’s archive. Follow each story to its original source or search for the featured videos on YouTube.</p>
-        <a class="external" href="https://dansus021.github.io/dunia-ada-baiknya/" aria-label="Open preview — Dunia Ada Baiknya" data-label="Buka pratinjau — Dunia Ada Baiknya"><span data-id="Buka pratinjau">Open preview</span><svg aria-hidden="true"><use href="#out"/></svg></a>
       </article>
     </section>
     <section id="studio" aria-labelledby="ct">
