@@ -272,5 +272,11 @@ html.dark, .dark body, .dark .skip { background:#11141b; color:#f7f7f3; color-sc
 #beyond-the-price .product-logo { height:39px }
 #dunia-ada-baiknya .product-logo { height:54px }
 .screens a:is([href="#beyond-the-price"],[href="#dunia-ada-baiknya"]) .screen-title { gap:.35em; font-size:clamp(.86rem,1.1vw,1.1rem) }
-#brewmap { --symbol:url("assets/brewmap-brand.png"); --cut:69% }
+/* BrewMap: mirror the current Atlas wordmark, not the legacy raster lockup. */
+@font-face { font-family:BrewMapDM; src:url("assets/brewmap-dm-sans.woff2") format("woff2"); font-weight:100 900; font-display:swap }
+#brewmap .brewmap-wordmark { display:flex; align-items:center; gap:8px; font-family:BrewMapDM,Arial,sans-serif; font-size:23px; font-weight:850; letter-spacing:.19em; line-height:1.1; color:#153955; white-space:nowrap; max-width:100% }
+#brewmap .brewmap-wordmark img { display:block; width:52px; height:auto; flex:none; clip-path:polygon(1% 60%,14% 12%,32% 1%,56% 15%,80% 4%,99% 65%,94% 69%,96% 77%,94% 82%,84% 84%,66% 89%,61% 92%,52% 99%) }
+.dark #brewmap .brewmap-wordmark { color:#ffefd7 }
+.dark #brewmap .brewmap-wordmark::after { content:none }
+@media (max-width:23rem) { #brewmap .brewmap-wordmark { font-size:18px; gap:5px; letter-spacing:.12em } #brewmap .brewmap-wordmark img { width:46px } }
 .screens a[href="#brewmap"] .screen-title { font-size:clamp(.86rem,1.1vw,1.1rem) }
